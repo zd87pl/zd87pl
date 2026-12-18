@@ -8,6 +8,7 @@ I write about leading teams of people *and* agents at [zygmuntdyras.com](https:/
 
 | Project | What it is |
 | --- | --- |
+| [**agent-build-loop**](https://github.com/zd87pl/agent-build-loop) | A zero-dependency Python ratchet loop for coding agents: keep/revert gates, protected-file guards, AutoFA-style regression detectors, reusable harness lessons, and multi-agent task routing (Claude Code, Gemini CLI, Grok, OpenRouter). 30-second local demo, no API key. |
 | [**LOCI**](https://github.com/zd87pl/loci-db) | Spatial memory for robots, drones and wearables: 4D (x, y, z, t) vector memory with novelty detection and an MCP server. `pip install loci-stdb` |
 | [**LOCI Companion**](https://zygmuntdyras.com/building-loci-companion-part-1/) | Prototype: a chest-worn camera pendant that remembers what you saw, where and when. Build notes on my blog. |
 | [**Enclave**](https://github.com/zd87pl/slm-vault) | A local agent that external AIs query over MCP, so they get answers instead of your documents. Early beta. |
@@ -29,6 +30,6 @@ I write about leading teams of people *and* agents at [zygmuntdyras.com](https:/
 
 ## Find me
 
-[Website & essays](https://zygmuntdyras.com) · [LinkedIn](https://www.linkedin.com/in/zdyras/)
+[Website & essays](https://zygmuntdyras.com) · [LinkedIn](https://www.linkedin.com/in/zdyras/) · [X](https://x.com/_saryd_)
 
 *Views are my own, not my employer's.*
